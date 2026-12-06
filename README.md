@@ -7,7 +7,7 @@ Full-stack developer working across **Java / Spring Boot, React / TypeScript, No
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://mohamedarshathsaleemgithubio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-arshath)
-[![Resume](https://img.shields.io/badge/Resume-PDF-D14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://mohamedarshathsaleem.github.io/Mohamed-Arshath-Resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-D14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://mohamedarshathsaleemgithubio.vercel.app/Mohamed-Arshath-Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedarshathsaleem@gmail.com)
 
 ---
